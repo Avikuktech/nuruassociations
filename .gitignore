@@ -1,0 +1,41 @@
+# WordPress configuration
+wp-config.php
+
+# Uploads
+wp-content/uploads/
+
+# Cache
+wp-content/cache/
+wp-content/upgrade/
+
+# Logs
+*.log
+error_log
+debug.log
+
+# Environment files
+.env
+.env.*
+
+# Node
+node_modules/
+
+# Composer
+vendor/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# AI1WM backups
+wp-content/ai1wm-backups/
+
+# Uploads
+wp-content/uploads/
+
+# Cache
+wp-content/cache/
